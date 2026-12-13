@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abyssal Angler — deep-sea fishing expedition</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%234ef2d8'/%3E%3C/svg%3E">
+<meta name="description" content="Five days aboard the RV Lumen: drop a glow lure into the sunlit shelf, the thermocline, or the abyss, sonar-ping the dark, and reel glowing predators past the tension line.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #01060f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    display: block;
+    box-shadow: 0 0 60px rgba(40, 180, 220, 0.25);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
